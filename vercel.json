@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "buildCommand": "node --check api/delivery.js && node --check lib/deliveryProviders.js && node --check assets/main-CBFN9BVq.js",
+  "outputDirectory": ".",
+  "headers": [
+    {
+      "source": "/store-config.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, must-revalidate" }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|src/|icon/|store-config\\.js|robots\\.txt).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
